@@ -30,4 +30,3 @@ Telecom customer churn dataset + market basket transaction data
 | `teleco_market_basket.csv` | Market basket input data |
 | `mba_rules.xls` | Generated association rules |
 | `mba_top3_rules.xls` | Top 3 rules by lift |
-| `D212 Task 3 Performance Assessment.docx` | Written report |
