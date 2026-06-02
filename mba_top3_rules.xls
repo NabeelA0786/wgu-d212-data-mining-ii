@@ -1,0 +1,4 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'SanDisk Ultra 64GB card'}),0.03919477403012932,0.22511485451761104,2.2911621760333793
+frozenset({'SanDisk Ultra 64GB card'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.03919477403012932,0.3989145183175034,2.291162176033379
+frozenset({'FEIYOLD Blue light Blocking Glasses'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.022930275963204905,0.3481781376518219,1.999758201015556

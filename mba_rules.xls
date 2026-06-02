@@ -1,0 +1,77 @@
+antecedents,consequents,support,confidence,lift
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'SanDisk Ultra 64GB card'}),0.03919477403012932,0.22511485451761104,2.2911621760333793
+frozenset({'SanDisk Ultra 64GB card'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.03919477403012932,0.3989145183175034,2.291162176033379
+frozenset({'FEIYOLD Blue light Blocking Glasses'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.022930275963204905,0.3481781376518219,1.999758201015556
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'FEIYOLD Blue light Blocking Glasses'}),0.022930275963204905,0.13169984686064318,1.9997582010155557
+frozenset({'10ft iPHone Charger Cable 2 Pack'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.023063591521130515,0.45646437994722955,1.9149548735929356
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'10ft iPHone Charger Cable 2 Pack'}),0.023063591521130515,0.09675615212527965,1.9149548735929356
+frozenset({'Nylon Braided Lightning to USB cable'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.023596853752832957,0.24755244755244757,1.9103815937149273
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'Nylon Braided Lightning to USB cable'}),0.023596853752832957,0.1820987654320988,1.9103815937149273
+frozenset({'Apple Lightning to Digital AV Adapter'}),frozenset({'Apple Pencil'}),0.02879616051193174,0.33027522935779813,1.8378297443715457
+frozenset({'Apple Pencil'}),frozenset({'Apple Lightning to Digital AV Adapter'}),0.02879616051193174,0.1602373887240356,1.8378297443715457
+frozenset({'FEIYOLD Blue light Blocking Glasses'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.027596320490601255,0.4190283400809717,1.7579035676439423
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'FEIYOLD Blue light Blocking Glasses'}),0.027596320490601255,0.11577181208053693,1.7579035676439423
+frozenset({'Anker USB C to HDMI Adapter'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.020930542594320756,0.3060428849902534,1.7577547322449394
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Anker USB C to HDMI Adapter'}),0.020930542594320756,0.12021439509954057,1.7577547322449392
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'SanDisk Ultra 64GB card'}),0.040927876283162246,0.17170022371364654,1.7475215442008993
+frozenset({'SanDisk Ultra 64GB card'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.040927876283162246,0.41655359565807326,1.7475215442008991
+frozenset({'SanDisk Ultra 64GB card'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.021997067057725635,0.22388059701492538,1.7277040722314356
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'SanDisk Ultra 64GB card'}),0.021997067057725635,0.1697530864197531,1.7277040722314354
+frozenset({'Logitech M510 Wireless mouse'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.021197173710171976,0.2966417910447761,1.7037596283513519
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Logitech M510 Wireless mouse'}),0.021197173710171976,0.1217457886676876,1.7037596283513519
+frozenset({'Nylon Braided Lightning to USB cable'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.027862951606452472,0.29230769230769227,1.678866768759571
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Nylon Braided Lightning to USB cable'}),0.027862951606452472,0.16003062787136293,1.678866768759571
+frozenset({'Premium Nylon USB Cable'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.020130649246767097,0.3942558746736292,1.6539783646123563
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Premium Nylon USB Cable'}),0.020130649246767097,0.08445190156599552,1.653978364612356
+frozenset({'Falcon Dust Off Compressed Gas'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.022796960405279298,0.38000000000000006,1.5941722595078303
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Falcon Dust Off Compressed Gas'}),0.022796960405279298,0.09563758389261746,1.5941722595078303
+frozenset({'Nylon Braided Lightning to USB cable'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.03572856952406346,0.37482517482517486,1.57246288387228
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Nylon Braided Lightning to USB cable'}),0.03572856952406346,0.1498881431767338,1.57246288387228
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.03546193840821224,0.20367534456355285,1.57177855922964
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.03546193840821224,0.27366255144032925,1.5717785592296398
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.04799360085321957,0.3703703703703704,1.5537741320739085
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.04799360085321957,0.20134228187919462,1.5537741320739085
+frozenset({'Stylus Pen for iPad'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.025196640447940274,0.2650771388499299,1.522468314328732
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Stylus Pen for iPad'}),0.025196640447940274,0.1447166921898928,1.522468314328732
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'HP 61 ink'}),0.03212904946007199,0.2479423868312757,1.5132757067708698
+frozenset({'HP 61 ink'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.03212904946007199,0.19609438567941412,1.5132757067708698
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Anker USB C to HDMI Adapter'}),0.024396747100386616,0.10234899328859061,1.4965298219448697
+frozenset({'Anker USB C to HDMI Adapter'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.024396747100386616,0.3567251461988304,1.4965298219448695
+frozenset({'Stylus Pen for iPad'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.03372883615517931,0.3548387096774194,1.4886158620191963
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Stylus Pen for iPad'}),0.03372883615517931,0.14149888143176736,1.4886158620191963
+frozenset({'Apple Lightning to Digital AV Adapter'}),frozenset({'USB 2.0 Printer cable'}),0.021997067057725635,0.25229357798165136,1.4761732671141707
+frozenset({'USB 2.0 Printer cable'}),frozenset({'Apple Lightning to Digital AV Adapter'}),0.021997067057725635,0.12870514820592824,1.4761732671141707
+frozenset({'HP 61 ink'}),frozenset({'Nylon Braided Lightning to USB cable'}),0.022930275963204905,0.13995117982099267,1.468215104667505
+frozenset({'Nylon Braided Lightning to USB cable'}),frozenset({'HP 61 ink'}),0.022930275963204905,0.24055944055944053,1.4682151046675047
+frozenset({'HP 62XL Tri-Color ink'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.020130649246767097,0.3439635535307517,1.4429925140012128
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'HP 62XL Tri-Color ink'}),0.020130649246767097,0.08445190156599552,1.4429925140012128
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.05972536995067324,0.3430321592649311,1.4390851379453289
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.05972536995067324,0.2505592841163311,1.4390851379453289
+frozenset({'SanDisk Ultra 64GB card'}),frozenset({'HP 61 ink'}),0.023063591521130515,0.23473541383989144,1.4326691124597442
+frozenset({'HP 61 ink'}),frozenset({'SanDisk Ultra 64GB card'}),0.023063591521130515,0.1407648494711147,1.4326691124597442
+frozenset({'Syntech USB C to USB Adapter'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.027463004932675644,0.33881578947368424,1.4213966649005065
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Syntech USB C to USB Adapter'}),0.027463004932675644,0.11521252796420582,1.4213966649005063
+frozenset({'Apple Lightning to Digital AV Adapter'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.021463804826023197,0.24617737003058102,1.4139176513012162
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'Apple Lightning to Digital AV Adapter'}),0.021463804826023197,0.12327718223583461,1.4139176513012162
+frozenset({'Logitech M510 Wireless mouse'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.023596853752832957,0.3302238805970149,1.385351973354703
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'Logitech M510 Wireless mouse'}),0.023596853752832957,0.09899328859060404,1.385351973354703
+frozenset({'HP 61 ink'}),frozenset({'VIVO Dual LCD Monitor Desk mount'}),0.03919477403012932,0.23921887713588283,1.3739516059695691
+frozenset({'VIVO Dual LCD Monitor Desk mount'}),frozenset({'HP 61 ink'}),0.03919477403012932,0.22511485451761104,1.3739516059695691
+frozenset({'HP 61 ink'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.05265964538061592,0.3213995117982099,1.3483320682317521
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'HP 61 ink'}),0.05265964538061592,0.220917225950783,1.348332068231752
+frozenset({'SanDisk Ultra 128GB card'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.020263964804692707,0.32,1.342460850111857
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'SanDisk Ultra 128GB card'}),0.020263964804692707,0.08501118568232663,1.342460850111857
+frozenset({'Screen Mom Screen Cleaner kit'}),frozenset({'Apple Pencil'}),0.03079589388081589,0.23765432098765432,1.322436989412756
+frozenset({'Apple Pencil'}),frozenset({'Screen Mom Screen Cleaner kit'}),0.03079589388081589,0.17136498516320472,1.322436989412756
+frozenset({'TopMate C5 Laptop Cooler pad'}),frozenset({'Dust-Off Compressed Gas 2 pack'}),0.023996800426609784,0.313588850174216,1.315564857470243
+frozenset({'Dust-Off Compressed Gas 2 pack'}),frozenset({'TopMate C5 Laptop Cooler pad'}),0.023996800426609784,0.10067114093959731,1.315564857470243
+frozenset({'Stylus Pen for iPad'}),frozenset({'Apple Pencil'}),0.021730435941874418,0.2286115007012623,1.2721178536796502
+frozenset({'Apple Pencil'}),frozenset({'Stylus Pen for iPad'}),0.021730435941874418,0.12091988130563798,1.27211785367965
+frozenset({'Nylon Braided Lightning to USB cable'}),frozenset({'Apple Pencil'}),0.021730435941874418,0.22797202797202798,1.2685594820609658
+frozenset({'Apple Pencil'}),frozenset({'Nylon Braided Lightning to USB cable'}),0.021730435941874418,0.12091988130563798,1.2685594820609658
+frozenset({'Apple USB-C Charger cable'}),frozenset({'USB 2.0 Printer cable'}),0.028529529396080524,0.21594349142280528,1.263488400282732
+frozenset({'USB 2.0 Printer cable'}),frozenset({'Apple USB-C Charger cable'}),0.028529529396080524,0.1669266770670827,1.263488400282732
+frozenset({'Stylus Pen for iPad'}),frozenset({'USB 2.0 Printer cable'}),0.020130649246767097,0.211781206171108,1.2391348108342286
+frozenset({'USB 2.0 Printer cable'}),frozenset({'Stylus Pen for iPad'}),0.020130649246767097,0.11778471138845555,1.2391348108342286
+frozenset({'HP 61 ink'}),frozenset({'USB 2.0 Printer cable'}),0.03439541394480736,0.209926769731489,1.2282844771886887
+frozenset({'USB 2.0 Printer cable'}),frozenset({'HP 61 ink'}),0.03439541394480736,0.20124804992199688,1.2282844771886887
